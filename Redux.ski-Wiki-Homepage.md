@@ -6,4 +6,5 @@ Decentralised Web3 communication for eight billion people. An open, trustless, p
 
 Redux is Built on [Solana](https://solana.com/), and is an entrant for [Ignition](https://ignition.devpost.com/).
 
-##Index
+## Index
+[tbc]
